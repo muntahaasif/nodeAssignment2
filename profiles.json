@@ -1,0 +1,25 @@
+[
+  {
+    "id": "b048699f-705d-4746-9150-1ac3ee42b5b1",
+    "name": "Muntaha Asif",
+    "email": "muntaha@example.com",
+    "age": 22,
+    "gender": "female",
+    "bio": "Front-end dev",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JS"
+    ],
+    "social": {
+      "github": "https://github.com/muntaha"
+    },
+    "createdAt": "2025-12-29T14:27:47.812Z",
+    "updatedAt": "2025-12-29T14:27:47.812Z"
+  },
+  {
+    "id": "21859e5a-9f1e-4702-ad1e-7577f5c8c69a",
+    "name": "Muntaha khan",
+    "email": "muntahakhan@example.com"
+  }
+]
